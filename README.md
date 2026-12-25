@@ -1,7 +1,5 @@
 ﻿AI巡查无人机系统——助力执法部门精准打击非法种植 深度学习无人机罂粟识别检测数据集的训练及应用
 
-@[toc]
-
 ![---](https://i-blog.csdnimg.cn/direct/7e9f4e8527ee4ec4bb88c4c602ec1668.png)
 
 罂粟数据集 3160张 YOLO格式，可直接训练 已经划分好
@@ -170,4 +168,4 @@ print(f"Validation mAP@0.5: {metrics.box.map50}")
 print(f"Validation mAP@0.5:0.95: {metrics.box.map}")
 ```
 
-
+这些步骤应该能帮助你成功地使用YOLOv8训练你的罂粟数据集。根据实际需要调整参数，例如增加或减少训练轮数、调整批量大小等，以达到最佳效果。如果你遇到任何问题或需要进一步的帮助，请随时提问！
